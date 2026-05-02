@@ -1,0 +1,9 @@
+Input:
+Enter number of items: 3
+Enter weights of items: 10 20 30
+Enter values of items: 60 100 120
+Enter capacity of knapsack: 50
+
+Output:
+Maximum value: 220
+Selected items (index): 2 1
